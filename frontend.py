@@ -11,7 +11,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🤖 AWS Lambda RAG Assistant")
+st.title("🤖 AWS Lambda Assistant")
 
 st.caption(
     "Retrieval Augmented Generation (RAG) powered by FastAPI, FAISS, Sentence Transformers and Gemini"
@@ -119,7 +119,6 @@ if prompt:
                         "content": error_message
                     }
                 )
-
 
 # Sidebar
 with st.sidebar:
